@@ -1,0 +1,182 @@
+- source_id: anthropic
+  display_name: Anthropic
+  category: ai_lab
+  base_url: https://www.anthropic.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: openai
+  display_name: OpenAI
+  category: ai_lab
+  base_url: https://openai.com
+  blog_index_url: https://openai.com/news/
+  feed_url: https://openai.com/news/rss.xml
+  preferred_method: feed
+  fallback_method: index
+  active: true
+  implementation_status: adapter_ready
+  notes: Feed-first discovery avoids Cloudflare challenges on the News index.
+  rate_limit_notes: Prefer RSS polling and avoid aggressive retries against challenged pages.
+
+- source_id: google_deepmind
+  display_name: Google DeepMind
+  category: ai_lab
+  base_url: https://deepmind.google
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: meta_ai
+  display_name: Meta AI
+  category: ai_lab
+  base_url: https://ai.meta.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: cohere
+  display_name: Cohere
+  category: ai_lab
+  base_url: https://cohere.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: hugging_face
+  display_name: Hugging Face
+  category: framework
+  base_url: https://huggingface.co
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: langchain
+  display_name: LangChain
+  category: framework
+  base_url: https://www.langchain.com
+  blog_index_url: https://blog.langchain.com/
+  feed_url: https://blog.langchain.com/rss/
+  preferred_method: feed
+  fallback_method: index
+  active: true
+  implementation_status: adapter_ready
+  notes: Ghost-hosted blog with feed support and archive pagination.
+  rate_limit_notes: Prefer RSS, then page through archive URLs only when needed.
+
+- source_id: llamaindex
+  display_name: LlamaIndex
+  category: framework
+  base_url: https://www.llamaindex.ai
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: microsoft_autogen
+  display_name: Microsoft AutoGen / Agent Framework
+  category: framework
+  base_url: https://microsoft.github.io/autogen/
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: crewai
+  display_name: CrewAI
+  category: framework
+  base_url: https://www.crewai.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: github
+  display_name: GitHub
+  category: coding_agent
+  base_url: https://github.blog
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: cursor
+  display_name: Cursor
+  category: coding_agent
+  base_url: https://cursor.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: replit
+  display_name: Replit
+  category: coding_agent
+  base_url: https://replit.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: cognition_labs
+  display_name: Cognition Labs / Devin
+  category: coding_agent
+  base_url: https://cognition.ai
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: sourcegraph_amp
+  display_name: Sourcegraph / Amp
+  category: coding_agent
+  base_url: https://sourcegraph.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: simon_willison
+  display_name: Simon Willison
+  category: practitioner
+  base_url: https://simonwillison.net
+  blog_index_url: https://simonwillison.net/entries/
+  feed_url: https://simonwillison.net/atom/entries/
+  preferred_method: feed
+  fallback_method: index
+  active: true
+  implementation_status: adapter_ready
+  notes: Use the entries-only Atom feed to avoid note and bookmark noise.
+  rate_limit_notes: Feed polling should be sufficient for routine discovery.
+
+- source_id: lilian_weng
+  display_name: Lilian Weng
+  category: practitioner
+  base_url: https://lilianweng.github.io
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: eugene_yan
+  display_name: Eugene Yan
+  category: practitioner
+  base_url: https://eugeneyan.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: jason_liu
+  display_name: Jason Liu
+  category: practitioner
+  base_url: https://jxnl.co
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: sebastian_raschka
+  display_name: Sebastian Raschka
+  category: practitioner
+  base_url: https://sebastianraschka.com
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
+
+- source_id: the_batch
+  display_name: The Batch / DeepLearning.AI
+  category: newsletter
+  base_url: https://www.deeplearning.ai
+  active: false
+  implementation_status: planned
+  notes: Registry stub for a future dossier and adapter pass.
